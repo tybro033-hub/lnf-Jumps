@@ -1,0 +1,118 @@
+00:08:46.279 26501 26501 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=)/@0xe763fdb,currentBufferRatio=1.0,desiredRatio=1.0
+10-31 00:08:46.279 26501 26558 E OpenGLRenderer: Unable to match the desired swap behavior.
+10-31 00:08:46.301 26501 26558 D BLASTBufferQueue: [VRI[]#9](f:0,a:5) producer disconnected before acquireNextBufferLocked
+10-31 00:08:46.328 26501 26501 I Quality : Skipped: false 2 cost 40.077324 refreshRate 16655767 bit false processName com.roblox.client
+10-31 00:08:46.338 26501 26501 W VRI[]   : handleResized abandoned!
+10-31 00:08:46.353 26501 26501 I ImeTracker: com.roblox.client:95be7ba9: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+10-31 00:08:46.383 26501 26501 I AppCompatViewInflater: app:theme is now deprecated. Please move to using android:theme instead.
+10-31 00:08:46.409 26501 26501 I AppCompatViewInflater: app:theme is now deprecated. Please move to using android:theme instead.
+10-31 00:08:46.595 26501 26501 D CompatibilityChangeReporter: Compat change id reported: 193247900; UID 10940; state: ENABLED
+10-31 00:08:46.630 26501 26501 I Quality : Skipped: false 17 cost 292.50632 refreshRate 16654228 bit false processName com.roblox.client
+10-31 00:08:47.264 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:47.264 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:47.483 26501 26501 D OplusViewDebugManager: OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@ac54c84 [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS true]
+10-31 00:08:47.483 26501 26501 D OplusViewDebugManager: OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@569fc6d [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS true]
+10-31 00:08:47.484 26501 26501 I ScrollIdentify: on fling
+10-31 00:08:47.484 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=53.75, y[0]=-19.75, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052193277, downTime=1052193052, deviceId=3, source=0x1002, displayId=0, eventId=278609295 } handled by client, just return
+10-31 00:08:47.515 26501 26501 I rbx.web : [t0$g.onPageStarted()-1]: -> https://www.roblox.com/challenge/cdn/hybrid?dark-mode=false&challenge-type=generic&app-type=android&challenge-metadata-json=eyJyZXF1ZXN0SGFzaCI6IjM1YzI2Nzk3MjU4NDUyYTUzYTNjMzFjNzAwYmE0ODU1ODE5NGZiYTc5Zjk0ZTBmZWUxMDU2N2MxYjg1N2ZjZWEiLCAicmVkZW1wdGlvblRva2VuIjoiIiwgImludGVncml0eVR5cGUiOiJwbGF5aW50ZWdyaXR5IiwgInNoYXJlZFBhcmFtZXRlcnMiOnsic2hvdWxkQW5hbHl6ZSI6ZmFsc2UsICJnZW5lcmljQ2hhbGxlbmdlSWQiOiIyZDNmMjY4ZC1jNjM4LTQ1M2EtYTcwZC0wMWE0NGExOTdiMzIiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6dHJ1ZSwgImRlbGF5UGFyYW1ldGVycyI6bnVsbH0sICJyZWZyZXNoUHJvdmlkZXIiOmZhbHNlLCAiY2hhbGxlbmdlSWQiOiIiLCAiYXR0ZXN0YXRpb25Ub2tlbiI6IiJ9&generic-challenge-id=2d3f268d-c638-453a-a70d-01a44a197b32&generic-challenge-type=deviceintegrity&
+10-31 00:08:47.570 26501 26501 I Quality : Skipped: false 1 cost 16.764973 refreshRate 16650424 bit false processName com.roblox.client
+10-31 00:08:47.691 26501 26501 I Quality : Skipped: false 1 cost 20.916412 refreshRate 16654446 bit false processName com.roblox.client
+10-31 00:08:47.849 26501 26501 I Quality : Skipped: false 1 cost 29.454844 refreshRate 16654342 bit false processName com.roblox.client
+10-31 00:08:47.874 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:47.874 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:47.890 26501 26501 I Quality : Skipped: false 1 cost 18.774445 refreshRate 16654639 bit false processName com.roblox.client
+10-31 00:08:47.929 26501 26501 I Quality : Skipped: false 1 cost 25.490349 refreshRate 16654574 bit false processName com.roblox.client
+10-31 00:08:48.049 26501 26501 I Quality : Skipped: false 1 cost 29.049694 refreshRate 16654658 bit false processName com.roblox.client
+10-31 00:08:48.076 26501 26501 I ScrollIdentify: on fling
+10-31 00:08:48.077 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=65.75, y[0]=28.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052193859, downTime=1052193668, deviceId=3, source=0x1002, displayId=0, eventId=112647669 } handled by client, just return
+10-31 00:08:48.482 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:48.482 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:48.601 26501 26501 I ScrollIdentify: on fling
+10-31 00:08:48.602 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=68.5, y[0]=31.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052194392, downTime=1052194267, deviceId=3, source=0x1002, displayId=0, eventId=596570562 } handled by client, just return
+10-31 00:08:48.697 26501 26501 I Quality : Skipped: false 3 cost 60.565796 refreshRate 16653853 bit false processName com.roblox.client
+10-31 00:08:49.003 26501 26501 I Quality : Skipped: false 1 cost 16.994501 refreshRate 16654666 bit false processName com.roblox.client
+10-31 00:08:49.276 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:49.276 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:49.422 26501 26501 I ScrollIdentify: on fling
+10-31 00:08:49.422 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=124.75, y[0]=452.0, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052195192, downTime=1052195067, deviceId=3, source=0x1002, displayId=0, eventId=694532313 } handled by client, just return
+10-31 00:08:49.423 26501 26501 I Quality : Skipped: false 1 cost 21.298143 refreshRate 16654325 bit false processName com.roblox.client
+10-31 00:08:49.547 26501 26501 I rbx.web : [t0$g.onPageFinished()-2]: onPageFinished. url=https://www.roblox.com/challenge/cdn/hybrid?dark-mode=false&challenge-type=generic&app-type=android&challenge-metadata-json=eyJyZXF1ZXN0SGFzaCI6IjM1YzI2Nzk3MjU4NDUyYTUzYTNjMzFjNzAwYmE0ODU1ODE5NGZiYTc5Zjk0ZTBmZWUxMDU2N2MxYjg1N2ZjZWEiLCAicmVkZW1wdGlvblRva2VuIjoiIiwgImludGVncml0eVR5cGUiOiJwbGF5aW50ZWdyaXR5IiwgInNoYXJlZFBhcmFtZXRlcnMiOnsic2hvdWxkQW5hbHl6ZSI6ZmFsc2UsICJnZW5lcmljQ2hhbGxlbmdlSWQiOiIyZDNmMjY4ZC1jNjM4LTQ1M2EtYTcwZC0wMWE0NGExOTdiMzIiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6dHJ1ZSwgImRlbGF5UGFyYW1ldGVycyI6bnVsbH0sICJyZWZyZXNoUHJvdmlkZXIiOmZhbHNlLCAiY2hhbGxlbmdlSWQiOiIiLCAiYXR0ZXN0YXRpb25Ub2tlbiI6IiJ9&generic-challenge-id=2d3f268d-c638-453a-a70d-01a44a197b32&generic-challenge-type=deviceintegrity&
+10-31 00:08:49.547 26501 26501 I WebFragmentRefreshHelper: [j.a()-1]: Checking is refresh is needed. url=https://www.roblox.com/challenge/cdn/hybrid?dark-mode=false&challenge-type=generic&app-type=android&challenge-metadata-json=eyJyZXF1ZXN0SGFzaCI6IjM1YzI2Nzk3MjU4NDUyYTUzYTNjMzFjNzAwYmE0ODU1ODE5NGZiYTc5Zjk0ZTBmZWUxMDU2N2MxYjg1N2ZjZWEiLCAicmVkZW1wdGlvblRva2VuIjoiIiwgImludGVncml0eVR5cGUiOiJwbGF5aW50ZWdyaXR5IiwgInNoYXJlZFBhcmFtZXRlcnMiOnsic2hvdWxkQW5hbHl6ZSI6ZmFsc2UsICJnZW5lcmljQ2hhbGxlbmdlSWQiOiIyZDNmMjY4ZC1jNjM4LTQ1M2EtYTcwZC0wMWE0NGExOTdiMzIiLCAidXNlQ29udGludWVNb2RlIjpmYWxzZSwgInJlbmRlck5hdGl2ZUNoYWxsZW5nZSI6dHJ1ZSwgImRlbGF5UGFyYW1ldGVycyI6bnVsbH0sICJyZWZyZXNoUHJvdmlkZXIiOmZhbHNlLCAiY2hhbGxlbmdlSWQiOiIiLCAiYXR0ZXN0YXRpb25Ub2tlbiI6IiJ9&generic-challenge-id=2d3f268d-c638-453a-a70d-01a44a197b32&generic-challenge-type=deviceintegrity&
+10-31 00:08:49.579 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:49.579 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:51.047 26501 26578 W InfluxV2Queue: Error creating the socket: failed to connect to ec2-54-165-151-168.compute-1.amazonaws.com/54.165.151.168 (port 8094) from /:: (port 49238): connect failed: ETIMEDOUT (Connection timed out)
+10-31 00:08:51.416 26501 26501 I ScrollIdentify: on fling
+10-31 00:08:51.416 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=76.0, y[0]=-6.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052197207, downTime=1052195366, deviceId=3, source=0x1002, displayId=0, eventId=1006482588 } handled by client, just return
+10-31 00:08:51.530 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:51.530 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:52.026 26501 26501 D OplusCursorFeedback: editorDetachFromWindow android.widget.Editor@684cb47
+10-31 00:08:52.098 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=81.25, y[0]=180.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052197890, downTime=1052197315, deviceId=3, source=0x1002, displayId=0, eventId=151078968 } handled by client, just return
+10-31 00:08:52.099 26501 26501 I Quality : Skipped: false 4 cost 81.93669 refreshRate 16652320 bit false processName com.roblox.client
+10-31 00:08:52.377 26501 26501 D ViewExtract: [OplusViewExtractManager] addViewExtractFlag: 10000001
+10-31 00:08:52.386 26501 26736 I AssistStructure: Flattened final assist data: 13752 bytes, containing 1 windows, 35 views
+10-31 00:08:52.490 26501 26501 I rbx.platform: [i.f()-3]: Flushed WebViewCookieHandler with Cookies from URL https://auth.roblox.com/v2/login
+10-31 00:08:52.490 26501 26501 I OnSetCookieHandlerImpl: [CookieProtocol$OnSetCookieHandlerImpl.lambda$onSetCookie$0()-2]: Updated WebViewCookieHandler with Cookies from URL https://auth.roblox.com/v2/login
+10-31 00:08:52.780 26501 27101 I Roblox  : 2025-10-30T14:09:07.032Z,51.032513,66e781c0,6 [FLog::DataModelPatchConfigurer] [_DataModelPatch] Update OTA config
+10-31 00:08:52.860 26501 26501 I rbx.datamodel: [c.a()-1]: onDataModelNotification() type:DID_LOG_IN data:{"username":"tybro6779","membershipType":0,"isUnder13":false,"countryCode":"AU","userId":9656594585,"displayName":"tybro6779"}
+10-31 00:08:52.860 26501 26501 I InitHelper: [k.I()-1]: onDidLoginEventFromLua: initState = INIT_STATE_DONE_OK, data = {"username":"tybro6779","membershipType":0,"isUnder13":false,"countryCode":"AU","userId":9656594585,"displayName":"tybro6779"}
+10-31 00:08:52.869 26501 26501 I SessionManager: [g.j()-1]: didLoggedIn
+10-31 00:08:52.883 26501 26501 V rbx.execute: [c.handleMessage()-2]: MTCH.handleMessage() group:PostLogin START size:3
+10-31 00:08:52.923 26501 26501 I rbx.purchaseflow: [h.i1()-7]: Connecting Google Billing's Client
+10-31 00:08:52.936 26501 26501 I Quality : Skipped: false 3 cost 52.931656 refreshRate 16655609 bit false processName com.roblox.client
+10-31 00:08:52.947 26501 26501 V rbx.execute: [c.handleMessage()-5]: MTCH.handleMessage() task:PushNotificationRegistration COMPLETE size:2
+10-31 00:08:52.947 26501 26501 V rbx.execute: [c.handleMessage()-5]: MTCH.handleMessage() task:GrantPendingPurchases COMPLETE size:1
+10-31 00:08:52.957 26501 26501 I rbx.datamodel: [c.a()-1]: onDataModelNotification() type:APP_READY data:Home
+10-31 00:08:52.957 26501 26501 I rbx.main: [ActivityNativeMain.d()-1]: onAppReady: Home
+10-31 00:08:52.957 26501 26501 W LinkingProtocol: Unbalanced calls to start and stop. Already started.
+10-31 00:08:52.999 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:52.999 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:53.039 26501 26961 I Roblox  : 2025-10-30T14:09:07.291Z,51.291725,6fafc1c0,6 [FLog::DataModelPatchConfigurer] [_DataModelPatch] Update OTA succeeded: {"SchemaVersion":"1","CanaryUserIds":[],"CanaryPercentage":0}
+10-31 00:08:53.039 26501 26961 I Roblox  : 2025-10-30T14:09:07.291Z,51.291897,6fafc1c0,6 [FLog::DataModelPatchConfigurer] [_DataModelPatch] Update OTA config not deployed
+10-31 00:08:53.072 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=456.0, y[0]=46.5, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052198864, downTime=1052198782, deviceId=3, source=0x1002, displayId=0, eventId=517589591 } handled by client, just return
+10-31 00:08:53.133 26501 26501 I Quality : Skipped: false 2 cost 34.005444 refreshRate 16653544 bit false processName com.roblox.client
+10-31 00:08:53.175 26501 26501 V rbx.execute: [c.handleMessage()-5]: MTCH.handleMessage() task:UserSelectedTheme COMPLETE size:0
+10-31 00:08:53.176 26501 26501 V rbx.execute: [c.handleMessage()-7]: MTCH.handleMessage() group:PostLogin complete
+10-31 00:08:53.176 26501 26501 I InitHelper: [k$d.a()-1]: onDidLoginEventFromLua: ... onPostLoginCompleted.
+10-31 00:08:53.176 26501 26501 I rbx.main: [ActivityNativeMain.S()-1]: navigateToMainScreen: IsLoggedIn = true
+10-31 00:08:53.176 26501 26501 I rbx.main: [ActivityNativeMain.P1()-1]: internalOnResume:
+10-31 00:08:53.180 26501 26501 I InitHelper: [k.o()-1]: After post login. StartedFor: SYSTEM
+10-31 00:08:53.181 26501 26501 I AppsFlyerManager: [a.d()-2]: login: enabled=true
+10-31 00:08:53.181 26501 26501 I AppsFlyerManager: [a.d()-5]: EnableAppsFlyerFacebookTracking: false, isUserAcquiredFromFacebookAd: false, eventName: af_login
+10-31 00:08:53.184 26501 26501 I AppsFlyerManager: [a.w()-2]: Login retention: enabled=true
+10-31 00:08:53.187 26501 27370 V SystemSensorManagerExtImpl: unRegisterListener by com.appsflyer.internal.x@71b819dc
+10-31 00:08:53.187 26501 27370 V SystemSensorManagerExtImpl: unRegisterListener by com.appsflyer.internal.x@6db70dde
+10-31 00:08:53.187 26501 27370 V SystemSensorManagerExtImpl: unRegisterListener by com.appsflyer.internal.x@ffaa7a92
+10-31 00:08:53.257 26501 26501 I Quality : Skipped: false 1 cost 24.46247 refreshRate 16653439 bit false processName com.roblox.client
+10-31 00:08:53.461 26501 26501 I Quality : Skipped: false 3 cost 62.064587 refreshRate 16654471 bit false processName com.roblox.client
+10-31 00:08:53.483 26501 26507 I m.roblox.client: NativeAlloc concurrent mark compact GC freed 11MB AllocSpace bytes, 91(10MB) LOS objects, 49% free, 12MB/24MB, paused 1.041ms,11.194ms total 155.135ms
+10-31 00:08:53.492 26501 26961 I Roblox  : 2025-10-30T14:09:07.744Z,51.744923,6fafc1c0,12 [DFLog::HttpTraceError] HttpResponse(#62 0x5ce73090) time:304.2ms (net:303.9ms callback:0.2ms timeInRetryQueue:0.0ms)status:400 Bad Request bodySize:55 url:{ "https://contacts.roblox.com/v1/user/get-tags" } ip:128.116.51.3 external:0 numberOfTimesRetried:0
+10-31 00:08:53.517 26501 26558 D OpenGLRenderer: SkiaOpenGLPipeline::setSurface: this=0x5b74c180, surface=NULL
+10-31 00:08:53.555 26501 26558 D OpenGLRenderer: SkiaOpenGLPipeline::setSurface: this=0x615c5700, surface=NULL
+10-31 00:08:53.596 26501 26501 I Quality : Skipped: false 6 cost 113.21751 refreshRate 16654655 bit false processName com.roblox.client
+10-31 00:08:53.616 26501 27095 D PermissionsProtocol: onHasPermissionRequest: {"permissions":["CONTACTS_ACCESS"]}
+10-31 00:08:53.625 26501 27095 D PermissionsProtocol: Has permission response: {"status":"DENIED","missingPermissions":["CONTACTS_ACCESS"]}
+10-31 00:08:53.631 26501 27095 D MessageBus: Publish response for protocol: PermissionsProtocol, method: HasPermissions.
+10-31 00:08:53.705 26501 26501 I Quality : Skipped: false 4 cost 72.298256 refreshRate 16655042 bit false processName com.roblox.client
+10-31 00:08:53.983 26501 28818 I rbx.purchaseflow: [h$d.a()-3]: Google Billing Client is setup
+10-31 00:08:54.001 26501 28674 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10940; state: ENABLED
+10-31 00:08:54.001 26501 28674 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10940; state: DISABLED
+10-31 00:08:54.024 26501 26501 I Quality : Skipped: false 1 cost 25.721537 refreshRate 16653735 bit false processName com.roblox.client
+10-31 00:08:54.090 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:54.090 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:54.154 26501 26501 I Quality : Skipped: false 1 cost 22.383625 refreshRate 16654791 bit false processName com.roblox.client
+10-31 00:08:54.185 26501 26501 I Quality : Skipped: false 1 cost 19.325974 refreshRate 16654378 bit false processName com.roblox.client
+10-31 00:08:54.262 26501 26501 I Quality : Skipped: false 3 cost 63.374832 refreshRate 16654236 bit false processName com.roblox.client
+10-31 00:08:54.284 26501 26501 I rbx.datamodel: [c.a()-1]: onDataModelNotification() type:LUA_HOME_PAGE_LOADED
+10-31 00:08:54.284 26501 26501 D rbx.stopwatch.report: NRI.addStopwatchCheckpoint() LuaHomePageLoaded
+10-31 00:08:54.287 26501 28405 D rbx.stopwatch.report: NRI.reportStopwatchAllStats()
+10-31 00:08:54.367 26501 26501 I Quality : Skipped: false 1 cost 18.380936 refreshRate 16653857 bit false processName com.roblox.client
+10-31 00:08:54.462 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=173.875, y[0]=390.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052200255, downTime=1052199880, deviceId=3, source=0x1002, displayId=0, eventId=496909964 } handled by client, just return
+10-31 00:08:54.775 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:54.776 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:54.868 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=423.25, y[0]=186.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flags=0x0, edgeFlags=0x0, pointerCount=1, historySize=0, eventTime=1052200646, downTime=1052200563, deviceId=3, source=0x1002, displayId=0, eventId=962905140 } handled by client, just return
+10-31 00:08:54.880 26501 26501 D PusexPrivate.Xyz: Feature name: -1 - Color animation | value: = 0 | Bool: = 1 | Text: = Empty
+10-31 00:08:54.880 26501 26501 V AutofillManager: notifyValueChanged(49): ignoring on state UNKNOWN
+10-31 00:08:54.926 26501 26501 I Quality : Skipped: false 1 cost 28.165636 refreshRate 16655562 bit false processName com.roblox.client
+10-31 00:08:55.404 26501 26501 V AutofillManager: requestHideFillUi(null): anchor = null
+10-31 00:08:55.404 26501 26501 V AutofillManager: No AutofillClient for com.roblox.client on context uk.lgl.modmenu.FloatingModMenuService@4a0545a
+10-31 00:08:55.453 26501 26501 D ViewRootImplExtImpl: MotionEvent MotionEvent { action=ACTION_UP, actionButton=0, id[0]=0, x[0]=435.75, y[0]=245.25, toolType[0]=TOOL_TYPE_FINGER, buttonState=0, classification=NONE, metaState=0, flag
